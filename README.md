@@ -17,6 +17,22 @@ One HTML file, or an app for Windows, macOS and Linux. All rights reserved.
 
 ---
 
+## What it looks like
+
+![A festival main stage: mapped LED walls, truss towers and beams over the field](docs/gallery/festival.png)
+
+| | |
+|---|---|
+| ![A club show with LED walls, movers and beams](docs/gallery/concert.png) *A club rig, lit and running* | ![A warehouse hall with ceiling LED blades](docs/gallery/concourse.png) *A 45 m warehouse hall: ceiling blades, truss runs, beams in the joists* |
+| ![A stadium bowl of LED ribbons](docs/gallery/stadium.png) *A stadium bowl: 104 walls, 1,318 panels, one file* | ![The front-of-house desk over a lit stage](docs/gallery/desk.png) *The FOH desk: beams, looks, strobes and movers, live* |
+
+![The Slice tab packing every wall onto the video signal](docs/gallery/slice.png)
+*Every wall placed on the video signal. This is what Resolume receives.*
+
+Every picture here is the app itself, drawing a real saved show.
+
+---
+
 ## What it is
 
 A rehearsal room for people who work with LED and light: VJs, screens techs, lighting
