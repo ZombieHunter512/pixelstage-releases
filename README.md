@@ -9,6 +9,8 @@ Resolume, and run the show. Nothing here is a mock-up: a 12″ box truss is 305 
 panel at P3.9 is 500 mm across, and the pixel map you export is the one you would hand a
 screens tech.
 
+![Pixel Stage — a 42-wall club show, the map, the lights and the desk](docs/screenshot.png)
+
 One HTML file, or an app for Windows, macOS and Linux. All rights reserved.
 
 > **This repository holds the built app and nothing else. No source lives here.**
