@@ -11,8 +11,7 @@ screens tech.
 
 One HTML file, or an app for Windows, macOS and Linux. All rights reserved.
 
-> **This repo holds the built app and nothing else. No source lives here.**
-> See [Why downloads have a repo of their own](#why-downloads-have-a-repo-of-their-own).
+> **This repository holds the built app and nothing else. No source lives here.**
 
 ---
 
@@ -217,49 +216,14 @@ This matters if you are handing the app to somebody, or trying it on a show mach
 
 ---
 
-## The two-copy rule
+## Updates
 
-> **Every release exists in BOTH repos. No exceptions, in either direction.**
->
-> Anything published here has its master in the private source repo, and any version cut
-> there must be mirrored here. A release that exists in only one of them is a fault to be
-> fixed, not a state to leave.
-
-The two copies do different jobs, which is why neither is optional:
-
-| | Source repo (private) | **This repo** (public) |
-|---|---|---|
-| Role | **Master** — the tag sits on the commit it was built from | **Mirror** — the copy users download |
-| Read by the updater | **Never** — the app carries no credentials | **Always** |
-| If it is missing | No archive and nothing to re-mirror from | **Nobody can update. This is an outage.** |
-
-CI does both on every release, master first, and fails the run if either copy comes up short
-of its files. The trap worth naming: the master succeeding makes the run *look* fine, while a
-missing mirror throws no error anywhere — it just means every copy in the world quietly stops
-finding updates.
-
-Releases from before the split (**v0.2.0 – v0.38.1**) were published in the source repo and
-have been copied here, so this repo holds the full history rather than only what came after.
-Their tags do not correspond to commits in this repo; the attached files are the originals.
-
-If you are publishing by hand for any reason, you are not finished until both repos have it.
-
-## Why downloads have a repo of their own
-
-The app updates itself, and the updater is a plain anonymous HTTPS request with no login
-attached. A GitHub release inherits the visibility of the repo it sits in, so releases kept
-beside private source would be unreachable to the very thing that needs to download them.
-Hence this repo: **public, binaries only.**
-
-`update-pointer.json` is the other half. Every installed copy reads it before checking for
-updates and follows the repo it names, so the project can move house without stranding copies
-already out in the world. It is mastered in the source repo and pushed here by CI — **edit it
-there, not here**, or the next release will overwrite your change.
-
-**This repository must stay public, permanently.** If it is ever made private, every installed
-copy of Pixel Stage in the world loses its update channel and its download links at the same
-moment, and it cannot be undone from the app's side. See **[GOTCHAS.md](GOTCHAS.md)** before
-changing anything about this repo's visibility.
+The app checks this repository for a new release when it starts, and **Help → Check for
+updates** does it on demand. Windows and Linux replace the app in place and restart; macOS
+downloads a fresh `.dmg`; the lite document is updated by downloading it again. That check is
+a plain request with no login, which is why the downloads live in a public repository of their
+own — and why this repository has to stay public: the day it is not, every installed copy
+stops finding updates at once. If a check fails, [HELPME.md](HELPME.md) covers it.
 
 ---
 
