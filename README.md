@@ -4,6 +4,8 @@
 
 [**Download the latest build →**](https://github.com/ZombieHunter512/pixelstage-releases/releases/latest)
 
+Made by Lost Pixel · [**More Tools by Lost Pixel →**](https://lostpixelmedia.com/)
+
 Build the venue in 3D, map every panel the way a real processor does, feed it live from
 Resolume, and run the show. Nothing here is a mock-up: a 12″ box truss is 305 mm, a 128 px
 panel at P3.9 is 500 mm across, and the pixel map you export is the one you would hand a
